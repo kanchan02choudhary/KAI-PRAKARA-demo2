@@ -1,0 +1,6 @@
+// Names, prices, descriptions and availability are DEMO placeholders.
+export const img=n=>`/images/kai-${String(n).padStart(2,'0')}.webp`;
+const rows=[['ER01', 'Dome Studs', 'Earrings', 3290, [25, 1]], ['ER02', 'Rose Studs', 'Earrings', 2990, [2, 3]], ['ER03', 'Sunburst Studs', 'Earrings', 3190, [4]], ['ER04', 'Baguette Double Hoops', 'Earrings', 2790, [5, 6]], ['ER05', 'Rectangle Hoops', 'Earrings', 2490, [7, 26]], ['NK01', 'Blossom Drop Necklace', 'Necklaces', 5990, [8, 9]], ['RG01', 'Petal Cluster Band', 'Rings', 4490, [10, 11]], ['RG02', 'Snowflake Dome Ring', 'Rings', 3890, [12, 13]], ['RG03', 'Blush Frame Ring', 'Rings', 3590, [14, 15]], ['RG04', 'Enamel Trio Ring', 'Rings', 3790, [16, 17]], ['RG05', 'Silver Wave Ring', 'Rings', 3390, [21, 24]], ['BR01', 'Clover Bracelet', 'Bracelets', 4290, [18]], ['BR02', 'Infinity Chain Bracelet', 'Bracelets', 3990, [19]], ['BR03', 'Flower Open Bangle', 'Bangles', 4690, [20]], ['BR04', 'Deco Open Cuff', 'Bangles', 4890, [22, 23]]];
+export const products=rows.map(([id,name,cat,price,g])=>({id,name,cat,price,image:g[0],gallery:g,desc:'Description to be confirmed by KAI PRAKARA.',availability:'Availability to be confirmed'}));
+export const newIds=['RG05','ER05','BR04','RG04'];
+export const categories=['Rings','Earrings','Necklaces','Bracelets','Bangles'];
